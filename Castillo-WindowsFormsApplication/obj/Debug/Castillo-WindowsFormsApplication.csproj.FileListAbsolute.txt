@@ -1,0 +1,9 @@
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\bin\Debug\Castillo-WindowsFormsApplication.exe.config
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\bin\Debug\Castillo-WindowsFormsApplication.exe
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\bin\Debug\Castillo-WindowsFormsApplication.pdb
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\obj\Debug\Castillo-WindowsFormsApplication.csprojResolveAssemblyReference.cache
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\obj\Debug\Castillo_WindowsFormsApplication.Form1.resources
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\obj\Debug\Castillo_WindowsFormsApplication.Properties.Resources.resources
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\obj\Debug\Castillo-WindowsFormsApplication.csproj.GenerateResource.Cache
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\obj\Debug\Castillo-WindowsFormsApplication.exe
+c:\users\statio113\documents\visual studio 2012\Projects\Castillo-WindowsFormsApplication\Castillo-WindowsFormsApplication\obj\Debug\Castillo-WindowsFormsApplication.pdb
